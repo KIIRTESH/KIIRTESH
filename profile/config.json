@@ -1,0 +1,99 @@
+{
+  "username": "KIIRTESH",
+  "name": "KIIRTESH SONI",
+  "role": "CS Undergrad & AI Builder",
+  "location": "KOLHAPUR",
+  "avatar": "avatar.jpg",
+  "about": [
+    {
+      "message": "feat(ai): building computer vision attendance systems & local AI tools",
+      "date": "today"
+    },
+    {
+      "message": "docs(dsa): mastering Data Structures & Algorithms in C/C++ and Python",
+      "date": "this week"
+    },
+    {
+      "message": "ship(retail): deployed ShopFast & Campus Lost and Found portals",
+      "date": "last month"
+    },
+    {
+      "message": "init(cse): started B.Tech Computer Science & Engineering at DYPSEM, Kolhapur",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "C",
+    "C++",
+    "Go",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Gemini API",
+    "OpenCV / Computer Vision",
+    "Git",
+    "GitHub",
+    "Ubuntu Linux",
+    "VS Code",
+    "Google Antigravity IDE",
+    "Celonis Studio",
+    "Canva"
+  ],
+  "projects": [
+    {
+      "name": "ShopFast (Shop-F)",
+      "link": "https://github.com/KIIRTESH/Shop-F",
+      "description": "Streamlined retail and fast-commerce storefront application that won 1st Prize at Eureka, DYPSEM.",
+      "language": "JavaScript / Python",
+      "tags": ["#retail-tech", "#hackathon-winner", "#full-stack"]
+    },
+    {
+      "name": "Campus Lost & Found",
+      "link": "https://github.com/KIIRTESH/Campus_Lost_And_Found",
+      "description": "Centralized campus utility portal enabling students to report, track, and recover lost items at DYPSEM.",
+      "language": "JavaScript",
+      "tags": ["#web-app", "#campus-utility", "#pbl"]
+    },
+    {
+      "name": "Malaria Detection",
+      "link": "https://github.com/KIIRTESH/Malaria-Detection",
+      "description": "Automated medical image classification system for detecting malaria parasites using computer vision.",
+      "language": "Python",
+      "tags": ["#computer-vision", "#healthcare-ai", "#deep-learning"]
+    },
+    {
+      "name": "KIRA 1.0",
+      "link": "https://github.com/KIIRTESH/KIRA_1.0",
+      "description": "Intelligent AI assistant and automation prototype built to streamline daily developer workflows.",
+      "language": "Python",
+      "tags": ["#ai-assistant", "#automation", "#python"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "value": "@KIIRTESH",
+      "url": "https://github.com/KIIRTESH",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "kiirtesh-soni",
+      "url": "https://www.linkedin.com/in/kiirtesh-soni-477708363/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "value": "kiirteshsoni05",
+      "url": "mailto:kiirteshsoni05@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Repositories",
+      "value": "KIIRTESH?tab=repos",
+      "url": "https://github.com/KIIRTESH?tab=repositories",
+      "icon": "repos"
+    }
+  ]
+}

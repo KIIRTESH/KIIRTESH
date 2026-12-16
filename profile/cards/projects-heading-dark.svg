@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="68" viewBox="0 0 1280 68" role="img" aria-label="Projects">
+  <defs>
+    <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAARsABAAAAAACNgAAAQRAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVF4AZBEICoYchHgLHgABNgIkAx4EIAWEPgcgDAcb+gZRVFCek311wBvSP8nBgy0WhhAmqFFdihNFEdXprobnccXrit/B/9da77mve7Zmuz9yAIBdYgnKh4UiFoZRfR3CITtrziytTbyc2XByDKTJSa3wYH3lu1brornvrnyQh8/b+9skkgCToi6BaEBhd2k8kUiiBDMZbMBxQDDhOKAeuMmozVlKPzCT/Q/QDvvqTE0sGIHnFwnFOJRs0v/VHkhLtf4ipQqV/59e7gSoWI1gqVjvoLvJgTqzHYEcAGBEIhEIatTQNnzsVCp5wH8DEAiaa84m3m0+Fm1dTz1gSS+fZuqwElgrEIAxbLIqVAwEGLJ8tcwcvQK4TUPT8p9/wPw8tW2Inn8GNtpL0FBCJGWghANN2bVi5VYBq85Fa5WPNFcmwxGLAgAEHLDwOizsFVhzrSpAHwAD7uCAsse8iQAFCjjQUFeD6BgtsHUdXEPOMzvrnrvtpusuuZj43yvqlg8gD0ANKAT1oBkA8ADAGBGxqlhIh5ygn1WUl5vNz7ZJi3LigjgvTA9T58Tpp1J2nIYxifv8BLt5HKbHfZXbkxBikksOjqUqRET1DcollMiilqfLMn22NjSdxfZSD/lIIPlgjgPyDHROnRVmczgINY673Yx2n86C2jc5LRymk2S3acx9vsGQkuiXQ74rucrRiriUmojW+cbtun5zOtx5E/YYlHt53v8vnFZTQ2f9M/e/kaKPy5QhsVdUhlEffXg+grAR9UJ9eQREr6/MppuhxaESkxkEvj4z2/8zZrUGpMz35PfM+7Q3GAX5pyk/xIjyIT+qcXzQBCl/GVygOcRhDudpNY902Bt4r79rIlJ5AEF5UM7R3Brbu0XrDCyn09O3Rl74BoakMh+PZ1Kw5SGfPpGtyQ8OlaJOTYta5SGYxBCfVLjq3ArMi7yOVYxNwNfhDty+kDHSUntgCgZX0sDplgsMrRYU1Pgk/BLpNLTP5zCjcEWngaP35m/m90dglHimEGp2NzNqLcvQWsazI5wm4PEJfNb1JDz0bujPK/eVAwEgYJN/uHTasiC/79fUuXrAq4fnHqP1L+9/+rmO2kz3EWTYhiB/Mmr7BPEGbSji+9T9XG6UuaICUpy8vAwUZlsAEMhzhNR5MhvPcwxEe3FUssB1flS01HhNmzx3aaevo7TX1nI6UWUsldFaY5kgR1nIHwEVnU+O8E8VEMBkRE5IntGqkKyUCIeYlISkVVjMKmRZSEreillEHjFuspiENVkhy+xilq1IIfK6dNZeZ5102h7p4gpd1Ru6q4/REPry2kbzF1aKiIIty1+EpwY6RrmGpnawWCtPvmSiZURaTMSqLoOsWZVELC8KtDxy7qqCFWoddLBCyqTT1oRNWILImXQBdJv7bmGY42v7HxSQ0suy8wMAAA==) format('woff2');}
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPsABAAAAAAB+AAAAOQAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAXBEICoRog3wLFgABNgIkAxYEIAWEJgcgDAcbRAZRFPEl+3FgN3wVYQHNhcGgjCWReJDCGJpFWOoDbDjG89/v97r2uS+AKGTGJy27qq9qWZKtjqtQrRFESrBGWRX4//PsbzVIBvZLagzgpHU6nUw/wPU/e67J5ZDrD6j/AdJhH1xOf0x7ff/DF3/jtzlraxunrSEeYRRYFGCUb33MNADY5tYei/kSB+EjSjTHNUeILw8uGAWUiEERDFuVgnPhUm0rBOng/H8QDNuXh6vcG3V/iPVAGCCbuurVB33U8VUDrvP23FQVNSiGiDRe4rVDAM9tam0nZ4u0k5Rs4jz7sULt1zo2CUQMKsziYhf38S0by8GdB0MuzoSYxddEZRIgKEh/faB6oP6BQsMsnmAW3xVg3KDSb5OOQbVGredScg2a03AP3HfbddcKKUfgE5oAw2AWGMFn/Ad0gIgopUTYHI2aHr+HBocHFwcNnVxe5vAOrKzgp5aWYPjAPHZyFmr/HH5qgYPvX1zEBaEwCknBchy83eJhnFB+b47RKdRt70w5eIKmclQwjMv7pKQIe1k3d2HdpDpVs/D9S2XpibCdfc5Yr22mvkl48phsG3XMuADjhMIwvzzYaCPEg1qlTjxgI4wmmpAM6PYSFEITSIX8CNFor0YyRBPQuX7DLXuQ4EpYlrkhFGP277TtEW2R5Kbo3FU2n2ffvx2Kg400IWReKxykHerBalQI9U+4kRApCRIhklAiI9Stf7a4RLJRvU5OOUUWf8IJP/EGEa8JP9SuP7c4SNmg1mx2L59Hp/dmdmWdd5C3EXGHdEBpcI27UtobtqdUXSUWPi7JvbijJa4ttnesSSnqoSuNjl0u6NlT7EWVfUV5hx3t8e2xPd4WpazfieAt/ZD9wz6kASBACfk3GloHBsLlXwcb7wV8mb94AfBlffbTT7n06kG0X6JfgbD9cfUU5ixywV61V083s4ymPVqdWhJlQDDsqUEv9Bt2awojjjXphvDBzxti1TMogz5Ac+AodPYNQp9lRqHfrixRGDUP/QZ9gAmjhp+jSRhuYLgN8bBgDXGxG9GBYmdlw6pGYWn5DLHzGFeH4cEopcVwGdWO4jPOjuGRoUqZKpUqjVFGoDKmUUcWPG1e8UcjLu8/qcPw2sG3ijqZV3GWM7RWCLXKhPs08mE4UEawMmhMYNkwfJBb4KmQ46VBqXLlrOxqyhOGlRnBcCsXlXrJFauFeETeOaUKiO43+X9k/DMAAAA=) format('woff2');}
+    svg, text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    
+    .hs { transform-box: fill-box; transform-origin: center; }
+    @keyframes headBeat {
+      0%, 60%, 88%, 100% { opacity: 1; transform: scale(1); }
+      66%, 72% { opacity: 0.25; transform: scale(0.4); }
+      82% { opacity: 1; transform: scale(1.1); }
+    }
+    .h0{animation:headBeat 11s ease-in-out 0.00s infinite;}
+.h1{animation:headBeat 11s ease-in-out 0.10s infinite;}
+.h2{animation:headBeat 11s ease-in-out 0.20s infinite;}
+.h3{animation:headBeat 11s ease-in-out 0.30s infinite;}
+.h4{animation:headBeat 11s ease-in-out 0.40s infinite;}
+.h5{animation:headBeat 11s ease-in-out 0.50s infinite;}
+
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+    
+  </defs>
+  
+    <rect x="0.5" y="0.5" width="1279" height="67" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+    <rect x="28" y="28" width="10" height="10" rx="2" fill="#24100F" class="hs h0"/><rect x="42" y="28" width="10" height="10" rx="2" fill="#5A0D12" class="hs h1"/><rect x="56" y="28" width="10" height="10" rx="2" fill="#9A1218" class="hs h2"/><rect x="70" y="28" width="10" height="10" rx="2" fill="#E1141A" class="hs h3"/><rect x="84" y="28" width="10" height="10" rx="2" fill="#FF5A5E" class="hs h4"/><rect x="98" y="28" width="10" height="10" rx="2" fill="#24100F" class="hs h5"/>
+    <text x="122" y="38.5" font-size="15" font-weight="700" fill="#FBF3EC">PROJECTS</text>
+    <text x="1250" y="38.5" text-anchor="end" font-size="12" font-weight="400" fill="#A98F8B">4 FEATURED REPOSITORIES</text>
+  
+</svg>
